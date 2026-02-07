@@ -1,0 +1,90 @@
+* {
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+  background: linear-gradient(135deg, #ffafcc, #ffc8dd);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.container {
+  z-index: 2;
+}
+
+.card {
+  background: white;
+  padding: 40px 30px;
+  border-radius: 25px;
+  width: 340px;
+  text-align: center;
+  box-shadow: 0 20px 45px rgba(0,0,0,0.15);
+}
+
+.emoji {
+  font-size: 55px;
+}
+
+h1 {
+  font-size: 20px;
+  margin: 20px 0 30px;
+}
+
+.name {
+  color: #ff4d6d;
+}
+
+.buttons {
+  position: relative;
+  height: 80px;
+}
+
+button {
+  padding: 14px 30px;
+  border-radius: 30px;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.yes {
+  background: #ff4d6d;
+  color: white;
+}
+
+.no {
+  background: #e0e0e0;
+  position: absolute;
+  right: 0;
+}
+
+.hint {
+  font-size: 12px;
+  color: gray;
+  margin-top: 20px;
+}
+
+/* Floating hearts */
+.hearts span {
+  position: absolute;
+  bottom: -20px;
+  font-size: 20px;
+  animation: float 6s linear infinite;
+}
+
+@keyframes float {
+  from {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  to {
+    transform: translateY(-110vh);
+    opacity: 0;
+  }
+}
